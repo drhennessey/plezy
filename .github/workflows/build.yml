@@ -12,22 +12,22 @@ on:
         description: Build Android
         default: true
         type: boolean
-      build_ios:
-        description: Build iOS
-        default: true
-        type: boolean
-      build_macos:
-        description: Build macOS
-        default: true
-        type: boolean
-      build_windows:
-        description: Build Windows
-        default: true
-        type: boolean
-      build_linux:
-        description: Build Linux
-        default: true
-        type: boolean
+#      build_ios:
+#       description: Build iOS
+#       default: true
+#       type: boolean
+#     build_macos:
+#       description: Build macOS
+#       default: true
+#       type: boolean
+#     build_windows:
+#       description: Build Windows
+#       default: true
+#       type: boolean
+#     build_linux:
+#       description: Build Linux
+#       default: true
+#       type: boolean
 
 env:
   # Only place this workflow names the SDK; .github/actions/setup-flutter-git pins the same release.
